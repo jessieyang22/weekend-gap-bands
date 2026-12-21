@@ -1,0 +1,29 @@
+{
+  "assets": 14,
+  "window": "2015-01-02 to 2026-12-18",
+  "spy_weekends": 541,
+  "spy_closed_variance_share_pct": 42.7,
+  "spy_weekend_p99_pct": 3.92,
+  "spy_weekend_p99_9_pct": 8.83,
+  "spy_weekend_to_weeknight_ratio": 1.2,
+  "spy_band2_cover_pct": 97.7,
+  "median_stock_weekend_p99_pct": 5.39,
+  "widest_weekend_p99": [
+    "TSLA",
+    10.37
+  ],
+  "narrowest_weekend_p99": [
+    "FXE",
+    1.07
+  ],
+  "mean_weekend_to_weeknight_ratio": 1.12,
+  "assets_ratio_below_2": 14,
+  "sqrt_time_ratio": 1.93,
+  "stocks_weeknight_p99_above_weekend": [
+    "AMZN",
+    "JPM",
+    "META"
+  ],
+  "gld_closed_variance_share_pct": 61.4,
+  "fxe_closed_variance_share_pct": 63.3
+}

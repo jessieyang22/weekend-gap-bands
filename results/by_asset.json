@@ -1,0 +1,730 @@
+{
+  "SPY": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 42.7,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 1.23,
+      "p99_pct": 2.53,
+      "p99.9_pct": 5.72,
+      "max_pct": 6.69,
+      "mean_abs_pct": 0.422
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 1.45,
+      "p99_pct": 3.92,
+      "p99.9_pct": 8.83,
+      "max_pct": 10.45,
+      "mean_abs_pct": 0.505
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 1.59,
+      "p99_pct": 1.74,
+      "p99.9_pct": 2.15,
+      "max_pct": 2.2,
+      "mean_abs_pct": 0.519
+    },
+    "weekend_to_weeknight_mean_ratio": 1.2,
+    "name": "S&P 500 ETF",
+    "weekend_band_cover_pct": {
+      "1": 88.4,
+      "2": 97.7,
+      "5": 99.4,
+      "10": 99.8
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -10.45
+      },
+      {
+        "reopen_day": "2020-03-09",
+        "gap_pct": -7.45
+      },
+      {
+        "reopen_day": "2015-08-24",
+        "gap_pct": -5.23
+      }
+    ]
+  },
+  "QQQ": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 39.3,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 1.65,
+      "p99_pct": 2.94,
+      "p99.9_pct": 5.53,
+      "max_pct": 6.73,
+      "mean_abs_pct": 0.552
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 1.69,
+      "p99_pct": 3.89,
+      "p99.9_pct": 8.66,
+      "max_pct": 9.46,
+      "mean_abs_pct": 0.621
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 1.79,
+      "p99_pct": 2.15,
+      "p99.9_pct": 3.8,
+      "max_pct": 4.01,
+      "mean_abs_pct": 0.655
+    },
+    "weekend_to_weeknight_mean_ratio": 1.12,
+    "name": "Nasdaq-100 ETF",
+    "weekend_band_cover_pct": {
+      "1": 83.6,
+      "2": 96.3,
+      "5": 99.2,
+      "10": 100.0
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -9.46
+      },
+      {
+        "reopen_day": "2015-08-24",
+        "gap_pct": -7.98
+      },
+      {
+        "reopen_day": "2026-11-23",
+        "gap_pct": 7.81
+      }
+    ]
+  },
+  "IWM": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 38.5,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 1.51,
+      "p99_pct": 3.29,
+      "p99.9_pct": 5.5,
+      "max_pct": 7.24,
+      "mean_abs_pct": 0.538
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 1.72,
+      "p99_pct": 4.59,
+      "p99.9_pct": 8.58,
+      "max_pct": 9.08,
+      "mean_abs_pct": 0.628
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 1.64,
+      "p99_pct": 2.77,
+      "p99.9_pct": 3.74,
+      "max_pct": 3.85,
+      "mean_abs_pct": 0.639
+    },
+    "weekend_to_weeknight_mean_ratio": 1.17,
+    "name": "Russell 2000 ETF",
+    "weekend_band_cover_pct": {
+      "1": 82.7,
+      "2": 96.2,
+      "5": 99.2,
+      "10": 100.0
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -9.08
+      },
+      {
+        "reopen_day": "2020-11-09",
+        "gap_pct": 8.15
+      },
+      {
+        "reopen_day": "2020-03-09",
+        "gap_pct": -7.11
+      }
+    ]
+  },
+  "GLD": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 61.4,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 1.52,
+      "p99_pct": 2.51,
+      "p99.9_pct": 5.46,
+      "max_pct": 5.98,
+      "mean_abs_pct": 0.539
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 1.82,
+      "p99_pct": 2.99,
+      "p99.9_pct": 4.31,
+      "max_pct": 4.68,
+      "mean_abs_pct": 0.586
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 1.84,
+      "p99_pct": 2.88,
+      "p99.9_pct": 3.57,
+      "max_pct": 3.66,
+      "mean_abs_pct": 0.709
+    },
+    "weekend_to_weeknight_mean_ratio": 1.09,
+    "name": "Gold ETF",
+    "weekend_band_cover_pct": {
+      "1": 82.1,
+      "2": 96.8,
+      "5": 100.0,
+      "10": 100.0
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2026-11-23",
+        "gap_pct": 4.68
+      },
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -3.99
+      },
+      {
+        "reopen_day": "2020-11-09",
+        "gap_pct": -3.7
+      }
+    ]
+  },
+  "USO": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 54.5,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 3.17,
+      "p99_pct": 5.84,
+      "p99.9_pct": 11.99,
+      "max_pct": 14.93,
+      "mean_abs_pct": 1.171
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 4.67,
+      "p99_pct": 8.71,
+      "p99.9_pct": 16.81,
+      "max_pct": 21.88,
+      "mean_abs_pct": 1.485
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 3.62,
+      "p99_pct": 5.7,
+      "p99.9_pct": 6.28,
+      "max_pct": 6.35,
+      "mean_abs_pct": 1.461
+    },
+    "weekend_to_weeknight_mean_ratio": 1.27,
+    "name": "Oil ETF",
+    "weekend_band_cover_pct": {
+      "1": 50.5,
+      "2": 77.0,
+      "5": 96.2,
+      "10": 99.4
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-09",
+        "gap_pct": -21.88
+      },
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -12.5
+      },
+      {
+        "reopen_day": "2020-04-20",
+        "gap_pct": -10.69
+      }
+    ]
+  },
+  "FXE": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 63.3,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 0.77,
+      "p99_pct": 1.3,
+      "p99.9_pct": 1.98,
+      "max_pct": 2.93,
+      "mean_abs_pct": 0.284
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 0.74,
+      "p99_pct": 1.07,
+      "p99.9_pct": 1.86,
+      "max_pct": 2.24,
+      "mean_abs_pct": 0.281
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 1.07,
+      "p99_pct": 1.31,
+      "p99.9_pct": 1.57,
+      "max_pct": 1.61,
+      "mean_abs_pct": 0.376
+    },
+    "weekend_to_weeknight_mean_ratio": 0.99,
+    "name": "Euro ETF",
+    "weekend_band_cover_pct": {
+      "1": 97.5,
+      "2": 99.8,
+      "5": 100.0,
+      "10": 100.0
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2015-08-24",
+        "gap_pct": 2.24
+      },
+      {
+        "reopen_day": "2022-07-05",
+        "gap_pct": -1.61
+      },
+      {
+        "reopen_day": "2017-04-24",
+        "gap_pct": 1.53
+      }
+    ]
+  },
+  "AAPL": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 41.3,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 2.17,
+      "p99_pct": 4.58,
+      "p99.9_pct": 8.13,
+      "max_pct": 8.83,
+      "mean_abs_pct": 0.669
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 2.41,
+      "p99_pct": 6.22,
+      "p99.9_pct": 11.52,
+      "max_pct": 12.96,
+      "mean_abs_pct": 0.822
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 2.46,
+      "p99_pct": 2.93,
+      "p99.9_pct": 5.48,
+      "max_pct": 5.8,
+      "mean_abs_pct": 0.788
+    },
+    "weekend_to_weeknight_mean_ratio": 1.23,
+    "name": "Apple",
+    "weekend_band_cover_pct": {
+      "1": 74.9,
+      "2": 92.5,
+      "5": 98.6,
+      "10": 99.7
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -12.96
+      },
+      {
+        "reopen_day": "2015-08-24",
+        "gap_pct": -10.3
+      },
+      {
+        "reopen_day": "2024-08-05",
+        "gap_pct": -9.45
+      }
+    ]
+  },
+  "MSFT": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 41.2,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 2.08,
+      "p99_pct": 4.37,
+      "p99.9_pct": 8.8,
+      "max_pct": 12.13,
+      "mean_abs_pct": 0.67
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 1.9,
+      "p99_pct": 4.49,
+      "p99.9_pct": 8.99,
+      "max_pct": 11.86,
+      "mean_abs_pct": 0.67
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 1.92,
+      "p99_pct": 2.44,
+      "p99.9_pct": 3.49,
+      "max_pct": 3.62,
+      "mean_abs_pct": 0.658
+    },
+    "weekend_to_weeknight_mean_ratio": 1.0,
+    "name": "Microsoft",
+    "weekend_band_cover_pct": {
+      "1": 79.6,
+      "2": 95.6,
+      "5": 99.4,
+      "10": 99.8
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -11.86
+      },
+      {
+        "reopen_day": "2020-03-09",
+        "gap_pct": -6.54
+      },
+      {
+        "reopen_day": "2015-08-24",
+        "gap_pct": -6.08
+      }
+    ]
+  },
+  "NVDA": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 40.0,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 3.32,
+      "p99_pct": 6.69,
+      "p99.9_pct": 15.82,
+      "max_pct": 26.15,
+      "mean_abs_pct": 1.157
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 3.64,
+      "p99_pct": 9.14,
+      "p99.9_pct": 23.17,
+      "max_pct": 33.07,
+      "mean_abs_pct": 1.309
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 2.95,
+      "p99_pct": 4.18,
+      "p99.9_pct": 6.72,
+      "max_pct": 7.04,
+      "mean_abs_pct": 1.152
+    },
+    "weekend_to_weeknight_mean_ratio": 1.13,
+    "name": "Nvidia",
+    "weekend_band_cover_pct": {
+      "1": 55.9,
+      "2": 82.8,
+      "5": 97.4,
+      "10": 99.2
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2026-11-23",
+        "gap_pct": 33.07
+      },
+      {
+        "reopen_day": "2019-01-28",
+        "gap_pct": -14.74
+      },
+      {
+        "reopen_day": "2024-08-05",
+        "gap_pct": -14.18
+      }
+    ]
+  },
+  "AMZN": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 45.7,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 2.43,
+      "p99_pct": 6.69,
+      "p99.9_pct": 12.42,
+      "max_pct": 20.08,
+      "mean_abs_pct": 0.833
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 2.3,
+      "p99_pct": 5.37,
+      "p99.9_pct": 8.61,
+      "max_pct": 9.14,
+      "mean_abs_pct": 0.808
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 2.42,
+      "p99_pct": 3.17,
+      "p99.9_pct": 4.42,
+      "max_pct": 4.57,
+      "mean_abs_pct": 0.801
+    },
+    "weekend_to_weeknight_mean_ratio": 0.97,
+    "name": "Amazon",
+    "weekend_band_cover_pct": {
+      "1": 74.1,
+      "2": 93.1,
+      "5": 98.9,
+      "10": 100.0
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2025-05-12",
+        "gap_pct": 9.14
+      },
+      {
+        "reopen_day": "2024-08-05",
+        "gap_pct": -8.15
+      },
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -8.04
+      }
+    ]
+  },
+  "TSLA": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 37.8,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 4.38,
+      "p99_pct": 8.77,
+      "p99.9_pct": 13.21,
+      "max_pct": 17.15,
+      "mean_abs_pct": 1.31
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 4.85,
+      "p99_pct": 10.37,
+      "p99.9_pct": 14.74,
+      "max_pct": 15.49,
+      "mean_abs_pct": 1.658
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 5.13,
+      "p99_pct": 7.98,
+      "p99.9_pct": 14.13,
+      "max_pct": 14.9,
+      "mean_abs_pct": 1.694
+    },
+    "weekend_to_weeknight_mean_ratio": 1.27,
+    "name": "Tesla",
+    "weekend_band_cover_pct": {
+      "1": 45.0,
+      "2": 73.7,
+      "5": 94.9,
+      "10": 98.9
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2018-10-01",
+        "gap_pct": 15.49
+      },
+      {
+        "reopen_day": "2020-09-08",
+        "gap_pct": -14.9
+      },
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -14.11
+      }
+    ]
+  },
+  "META": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 50.9,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 2.61,
+      "p99_pct": 7.49,
+      "p99.9_pct": 19.7,
+      "max_pct": 24.53,
+      "mean_abs_pct": 0.897
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 2.3,
+      "p99_pct": 5.06,
+      "p99.9_pct": 10.52,
+      "max_pct": 10.55,
+      "mean_abs_pct": 0.844
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 2.13,
+      "p99_pct": 3.03,
+      "p99.9_pct": 3.94,
+      "max_pct": 4.05,
+      "mean_abs_pct": 0.775
+    },
+    "weekend_to_weeknight_mean_ratio": 0.94,
+    "name": "Meta",
+    "weekend_band_cover_pct": {
+      "1": 73.4,
+      "2": 91.9,
+      "5": 99.1,
+      "10": 99.7
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -10.55
+      },
+      {
+        "reopen_day": "2015-08-24",
+        "gap_pct": -10.49
+      },
+      {
+        "reopen_day": "2024-08-05",
+        "gap_pct": -7.54
+      }
+    ]
+  },
+  "JPM": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 44.2,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 1.96,
+      "p99_pct": 4.02,
+      "p99.9_pct": 7.19,
+      "max_pct": 9.02,
+      "mean_abs_pct": 0.653
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 2.22,
+      "p99_pct": 3.85,
+      "p99.9_pct": 14.03,
+      "max_pct": 18.01,
+      "mean_abs_pct": 0.751
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 2.07,
+      "p99_pct": 2.85,
+      "p99.9_pct": 3.72,
+      "max_pct": 3.82,
+      "mean_abs_pct": 0.724
+    },
+    "weekend_to_weeknight_mean_ratio": 1.15,
+    "name": "JPMorgan",
+    "weekend_band_cover_pct": {
+      "1": 77.5,
+      "2": 93.0,
+      "5": 99.2,
+      "10": 99.7
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -18.01
+      },
+      {
+        "reopen_day": "2020-03-09",
+        "gap_pct": -10.65
+      },
+      {
+        "reopen_day": "2020-11-09",
+        "gap_pct": 9.91
+      }
+    ]
+  },
+  "XOM": {
+    "n_sessions": 3009,
+    "first": "2015-01-02",
+    "last": "2026-12-18",
+    "closed_variance_share_pct": 40.2,
+    "weeknight": {
+      "n": 2355,
+      "p95_pct": 1.98,
+      "p99_pct": 3.74,
+      "p99.9_pct": 7.16,
+      "max_pct": 10.3,
+      "mean_abs_pct": 0.679
+    },
+    "weekend": {
+      "n": 541,
+      "p95_pct": 2.41,
+      "p99_pct": 5.41,
+      "p99.9_pct": 11.76,
+      "max_pct": 12.54,
+      "mean_abs_pct": 0.803
+    },
+    "long_closure": {
+      "n": 112,
+      "p95_pct": 2.32,
+      "p99_pct": 3.05,
+      "p99.9_pct": 4.49,
+      "max_pct": 4.66,
+      "mean_abs_pct": 0.732
+    },
+    "weekend_to_weeknight_mean_ratio": 1.18,
+    "name": "Exxon",
+    "weekend_band_cover_pct": {
+      "1": 76.6,
+      "2": 92.2,
+      "5": 99.1,
+      "10": 99.7
+    },
+    "worst_closures": [
+      {
+        "reopen_day": "2020-03-09",
+        "gap_pct": -12.54
+      },
+      {
+        "reopen_day": "2020-11-09",
+        "gap_pct": 11.1
+      },
+      {
+        "reopen_day": "2020-03-16",
+        "gap_pct": -9.76
+      }
+    ]
+  }
+}
